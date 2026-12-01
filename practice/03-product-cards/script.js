@@ -13,5 +13,20 @@ const courses = [
   { title: "CSS", lessons: 6 },
   { title: "JavaScript", lessons: 10 },
 ];
+const grid = document.querySelector("#grid")
+
+
+courses.forEach(course => {
+  const card = document.createElement("div");
+  card.classList.add("card");
+  const h3 = document.createElement("h3")
+  h3.textContent = course.title
+  const p = document.createElement("p")
+  p.textContent =` ${course.lessons} lessons`
+
+  card.append(h3, p)
+  grid.append(card);
+})
+
 
 // your code
